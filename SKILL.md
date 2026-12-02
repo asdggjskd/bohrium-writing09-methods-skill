@@ -79,8 +79,13 @@ Source entries must identify real supplied files and precise locators. Change re
 
 If editable Office, slide, or diagram outputs are requested, also generate real rendered PDF or PNG previews with available tools and record any rendering failure. Runtime artifacts may be binary even though Skill resources are text-only.
 
+After the chapter, checklist, and structured result exist, perform one bounded omission-repair pass before final validation. Compare the task requirements and source ledger against the main chapter, coverage keys, and checklist. If a supported fact or required step is absent, misplaced, assigned to the wrong experimental phase, given an inconsistent unit, or present only in an auxiliary file, revise the main chapter at the appropriate location and synchronize the checklist, `result.json`, and `change_records`. Recheck every revised statement against its source.
+
+Do not use this pass to add unsupported facts, duplicate satisfactory content, force a comprehensive table, or repeatedly rewrite prose that already satisfies the task. If an omission cannot be repaired because evidence is absent or conflicting, retain its specific confirmation ID and honest status rather than marking it closed. Reserve enough request and time budget for this pass; finish only when each supported required item is in the correct deliverable or remains an explicit unresolved confirmation.
+
 Before finishing, verify that:
 
+- the bounded omission-repair pass was performed, and any supported omissions were repaired in the main artifact and synchronized across auxiliary outputs;
 - the main artifact exists, is editable, follows the requested language and format, addresses the actual task, and keeps internal audit IDs out of the publication-facing prose unless requested;
 - all six coverage keys were considered and mapped to the research type without fabricated terms;
 - values, units, versions, splits, phase conditions, controls, repetitions, metrics, and commands agree with their sources;
