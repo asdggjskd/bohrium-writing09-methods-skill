@@ -43,6 +43,10 @@ Follow the requested template and produce the actual generation, completion, rev
 
 Use continuous academic prose for the chapter and lists or tables only where they improve executable detail or are requested. Do not force a comprehensive parameter table or duplicate the same values across prose, tables, and appendices. Preserve supported text during revision and record substantive changes.
 
+Keep the publication-facing main text separate from internal audit notation. Unless the task requests inline evidence IDs, do not place internal fact IDs (`F001`), source IDs (`S01`), confirmation IDs (`CF01`), configuration key paths, or evidence-ledger references in the chapter body. Use the requested citation style and natural source names where a citation is needed. Keep detailed fact/source mapping in `result.json`, the checklist, or an optional evidence file.
+
+When unresolved issues affect use of the chapter, consolidate them into one short, clearly labelled author-confirmation or limitations section instead of interleaving audit commentary throughout the methods prose. This separation must not remove supported steps, exact values, source traceability, or uncertainty; use the space for complete, readable scientific content rather than repeated disclaimers.
+
 Every number, term, citation, figure reference, and critical procedural claim must be traceable to the ledger. Do not claim that an experiment was run, software was installed, a result was reproduced, or a comparison was controlled unless the evidence says so.
 
 ## 4. Deliver an evidence-bound reproduction checklist
@@ -51,7 +55,7 @@ Unless the contract forbids an additional artifact, write `/app/output/reproduct
 
 If an item is absent, write a specific confirmation need and link its `CF-xx` ID; do not populate it with a guessed value. Mark an item `not_applicable` only with a material-based reason. If extra files are disallowed, put the checklist in the requested structured result or as a short chapter subsection instead.
 
-Create a separate `evidence.json` only when the contract requires it or the source mapping is too extensive for `result.json`. The working ledger, chapter, checklist, and result must use consistent fact and confirmation IDs.
+Create a separate `evidence.json` only when the contract requires it or the source mapping is too extensive for `result.json`. The working ledger, checklist, and result must use consistent fact and confirmation IDs; the chapter need not display those internal IDs.
 
 ## 5. Handle gaps, conflicts, and failures honestly
 
@@ -77,7 +81,7 @@ If editable Office, slide, or diagram outputs are requested, also generate real 
 
 Before finishing, verify that:
 
-- the main artifact exists, is editable, follows the requested language and format, and addresses the actual task;
+- the main artifact exists, is editable, follows the requested language and format, addresses the actual task, and keeps internal audit IDs out of the publication-facing prose unless requested;
 - all six coverage keys were considered and mapped to the research type without fabricated terms;
 - values, units, versions, splits, phase conditions, controls, repetitions, metrics, and commands agree with their sources;
 - every critical fact and checklist item has a source or an explicit confirmation ID;
